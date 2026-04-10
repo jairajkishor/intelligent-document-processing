@@ -1,0 +1,5 @@
+text,label
+"Invoice number INV001 total amount 1200 date 12/03/2024",invoice
+"Receipt for payment of 200",receipt
+"Electricity bill amount due 1500",bill
+"Bank statement showing transactions",bank_statement
